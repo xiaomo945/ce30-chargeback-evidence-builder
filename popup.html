@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CE 3.0 Chargeback Evidence Builder</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <img src="icons/icon-32.png" alt="CE 3.0" width="24" height="24" />
+      <div>
+        <h1>CE 3.0 Evidence Builder</h1>
+        <p>100% Local · Zero API Keys · Zero Uploads</p>
+      </div>
+    </div>
+    <span class="badge-local">RAM Only</span>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button type="button" class="tab is-active" data-tab="entry" role="tab">1. Scan &amp; Entry</button>
+    <button type="button" class="tab" data-tab="verdict" role="tab">2. CE 3.0 Check</button>
+    <button type="button" class="tab" data-tab="packet" role="tab">3. Packet &amp; Pro</button>
+  </nav>
+
+  <main>
+    <section class="panel is-active" id="tab-entry">
+      <div class="action-row">
+        <button type="button" id="btnScanTab" class="btn btn-primary">Scan Active Tab</button>
+        <button type="button" id="btnLoadSample" class="btn btn-ghost">Load Sample Case</button>
+        <button type="button" id="btnClear" class="btn btn-ghost btn-sm">Clear</button>
+      </div>
+      <div id="scanNotice" class="notice" hidden></div>
+
+      <fieldset class="card">
+        <legend>Disputed Transaction (10.4)</legend>
+        <div class="grid-2">
+          <label>Ref ID<input id="d_id" placeholder="dp_... or #10489" /></label>
+          <label>Date (YYYY-MM-DD)<input id="d_date" type="date" /></label>
+          <label>Amount<input id="d_amount" placeholder="$149.00" /></label>
+          <label>Card Last 4<input id="d_last4" placeholder="4242" maxlength="4" /></label>
+          <label class="span-2">Email / Account ID<input id="d_email" placeholder="buyer@example.com" /></label>
+          <label>IP Address<input id="d_ip" placeholder="203.0.113.42" /></label>
+          <label>Device ID<input id="d_device" placeholder="dev_abc991" /></label>
+          <label class="span-2">Shipping Address<input id="d_addr" placeholder="123 Main St, Apt 4, Austin, TX 78701" /></label>
+          <label class="span-2">Tracking / Fulfillment<input id="d_tracking" placeholder="UPS 1Z... Delivered" /></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="card">
+        <legend>Prior Undisputed Tx #1 (120-365d Earlier)</legend>
+        <div class="grid-2">
+          <label>Ref ID<input id="p1_id" placeholder="ch_..." /></label>
+          <label>Date<input id="p1_date" type="date" /></label>
+          <label>Amount<input id="p1_amount" placeholder="$149.00" /></label>
+          <label class="chk"><input id="p1_undisputed" type="checkbox" checked /> Undisputed</label>
+          <label class="span-2">Email / Account ID<input id="p1_email" /></label>
+          <label>IP Address<input id="p1_ip" /></label>
+          <label>Device ID<input id="p1_device" /></label>
+          <label class="span-2">Shipping Address<input id="p1_addr" /></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="card">
+        <legend>Prior Undisputed Tx #2 (120-365d Earlier)</legend>
+        <div class="grid-2">
+          <label>Ref ID<input id="p2_id" placeholder="ch_..." /></label>
+          <label>Date<input id="p2_date" type="date" /></label>
+          <label>Amount<input id="p2_amount" placeholder="$99.00" /></label>
+          <label class="chk"><input id="p2_undisputed" type="checkbox" checked /> Undisputed</label>
+          <label class="span-2">Email / Account ID<input id="p2_email" /></label>
+          <label>IP Address<input id="p2_ip" /></label>
+          <label>Device ID<input id="p2_device" /></label>
+          <label class="span-2">Shipping Address<input id="p2_addr" /></label>
+        </div>
+      </fieldset>
+
+      <button type="button" id="btnEvaluate" class="btn btn-primary btn-full">Run Visa CE 3.0 Check</button>
+    </section>
+
+    <section class="panel" id="tab-verdict">
+      <div id="verdictBanner" class="verdict-card">
+        <strong id="verdictTitle">Run check to evaluate</strong>
+        <span id="verdictSub">Checks 120-365 day window + 2/4 matching elements incl. IP or Device ID.</span>
+      </div>
+      <div class="card">
+        <h3>Date Windows (120-365 Days)</h3>
+        <div id="windowChecks" class="list"></div>
+      </div>
+      <div class="card">
+        <h3>Qualifying Data Elements (4 Rules)</h3>
+        <div id="elementChecks" class="list"></div>
+      </div>
+      <div class="card" id="gapsCard" hidden>
+        <h3>Gaps to Close Before Filing</h3>
+        <ul id="gapsList" class="gaps"></ul>
+      </div>
+      <button type="button" id="btnToPacket" class="btn btn-primary btn-full">Open Rebuttal Packet</button>
+    </section>
+
+    <section class="panel" id="tab-packet">
+      <div class="card pro-box">
+        <div class="pro-top">
+          <strong>Remove Draft Watermark + Full Evidence Kit</strong>
+          <span class="pill-pro">DK12 / Starter</span>
+        </div>
+        <p>Free tier includes unlimited local checks + watermarked draft export. Upgrade for the full Visa CE 3.0 &amp; Shopify/Stripe Chargeback Evidence Packet Vault, CSV logs &amp; rebuttal templates.</p>
+        <div class="pro-btns">
+          <a id="ctaSingle" class="btn btn-amber" target="_blank" rel="noopener noreferrer">CE 3.0 Vault ($49 / Promo)</a>
+          <a id="ctaStarter" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Starter Pack ($9)</a>
+        </div>
+        <div class="key-row">
+          <input id="licenseKey" placeholder="Paste DK12. / BP1. key to unlock clean export" />
+          <button type="button" id="btnUnlock" class="btn btn-sm btn-primary">Activate</button>
+        </div>
+        <div id="unlockMsg" class="micro"></div>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h3>Rebuttal Evidence Draft</h3>
+          <span id="draftMode" class="micro-pill">Watermarked Preview</span>
+        </div>
+        <textarea id="packetPreview" readonly rows="10"></textarea>
+        <div class="action-row" style="margin-top:8px;">
+          <button type="button" id="btnCopy" class="btn btn-primary">Copy Summary</button>
+          <button type="button" id="btnDownloadTxt" class="btn btn-ghost">Download .txt</button>
+          <button type="button" id="btnDownloadJson" class="btn btn-ghost">JSON</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <a href="https://tryouraitools.com/kit/" target="_blank" rel="noopener noreferrer">Pro Kits</a>
+    <span>·</span>
+    <a href="https://tryouraitools.com/privacy" target="_blank" rel="noopener noreferrer">Zero-Upload Privacy</a>
+    <span>·</span>
+    <a href="mailto:support@tryouraitools.com">Support</a>
+  </footer>
+
+  <script src="ce30-engine.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
