@@ -1,5 +1,7 @@
 # CE 3.0 Chargeback Evidence Builder (Stripe & Shopify)
 
+> **Founder Quick-Start Compliance Starter Pack ($9 on Gumroad)**: Prefer 1-click templates, checklists, and pre-built audit sheets? Grab the [$9 Starter Pack on Gumroad](https://9062378722276.gumroad.com/l/2027-founder-quickstart-compliance-starter-pack) or explore zero-upload tools at [TryOurAITools](https://tryouraitools.com/kit/).
+
 100% local Visa Compelling Evidence 3.0 (Reason Code 10.4) checker & rebuttal packet builder for Stripe Dashboard and Shopify Admin orders. Runs in browser memory with zero API keys and zero external network calls.
 
 ## Quick Install (Chrome & Microsoft Edge Developer Mode)
