@@ -13,7 +13,7 @@
 ## Free Tier vs Pro Evidence Vault
 - **Free Tier**: Unlimited local CE 3.0 checks (2 prior undisputed orders 120 to 365 days prior, 4 qualifying data elements + IP/Device anchor verification) and watermarked draft exports.
 - **Pro Upgrade & Unwatermarked Exports (Creem Direct Checkout)**:
-  - Single Evidence Packet Vault (`EARLY2027` code applied): [https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK?discount_code=EARLY2027](https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK?discount_code=EARLY2027)
+  - Single Evidence Packet Vault (`` code applied): [https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK](https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK)
   - Starter Pro Pack: [https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX)
   - License Key Claim Portal: [https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=exp1](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=exp1)
 
