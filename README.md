@@ -1,5 +1,7 @@
 # CE 3.0 Chargeback Evidence Builder (Stripe & Shopify)
 
+> **Separate templates only. This purchase does not activate the extension.**
+>
 > **Founder Quick-Start Compliance Starter Pack ($9 on Gumroad)**: Prefer 1-click templates, checklists, and pre-built audit sheets? Grab the [$9 Starter Pack on Gumroad](https://9062378722276.gumroad.com/l/2027-founder-quickstart-compliance-starter-pack) or explore zero-upload tools at [TryOurAITools](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=exp1).
 
 100% local Visa Compelling Evidence 3.0 (Reason Code 10.4) checker & rebuttal packet builder for Stripe Dashboard and Shopify Admin orders. Runs in browser memory with zero API keys and zero external network calls.
@@ -12,10 +14,9 @@
 
 ## Free Tier vs Pro Evidence Vault
 - **Free Tier**: Unlimited local CE 3.0 checks (2 prior undisputed orders 120 to 365 days prior, 4 qualifying data elements + IP/Device anchor verification) and watermarked draft exports.
-- **Pro Upgrade & Unwatermarked Exports (Creem Direct Checkout)**:
-  - Single Evidence Packet Vault (`` code applied): [https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK](https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK)
-  - Starter Pro Pack: [https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX)
-  - License Key Claim Portal: [https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=exp1](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=exp1)
+- **For clean exports:** Choose the [CE 3.0 Evidence Vault (DK12)](https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK). Check the final price at checkout. After purchase, [claim your key](https://tryouraitools.com/kit/) and use Activate in the extension.
+- **Already have a supported key?** Try Activate before buying anything else.
+- **Separate product:** The [$9 starter templates (DK0)](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) do not activate clean exports. If you bought the wrong product, contact support before paying again.
 
 ## Support & Disclaimer
 - Support: `support@tryouraitools.com` | Privacy: [https://tryouraitools.com/privacy](https://tryouraitools.com/privacy)

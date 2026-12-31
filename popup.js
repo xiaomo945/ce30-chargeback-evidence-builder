@@ -3,7 +3,7 @@
 
   // Live Track B Creem checkout URLs (swap dedicated $19 / $49-yr SKUs here once minted by Creem v3).
   var PRICING_CONFIG = {
-    singleVaultUrl: 'https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK?discount_code=EARLY2027',
+    singleVaultUrl: 'https://www.creem.io/product/prod_1Yu0ovWjQBSHSy9dkpXvCK',
     starterPackUrl: 'https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX',
     claimPortalUrl: 'https://tryouraitools.com/kit/'
   };
