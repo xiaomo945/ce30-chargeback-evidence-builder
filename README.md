@@ -6,7 +6,10 @@
 
 100% local Visa Compelling Evidence 3.0 (Reason Code 10.4) checker & rebuttal packet builder for Stripe Dashboard and Shopify Admin orders. Runs in browser memory with zero API keys and zero external network calls.
 
-## Quick Install (Chrome & Microsoft Edge Developer Mode)
+## One-Click Install (Microsoft Edge Add-ons - LIVE)
+- **Microsoft Edge Add-ons**: [Install CE 3.0 Chargeback Evidence Builder (v1.0.0)](https://microsoftedge.microsoft.com/addons/detail/bgbimeaaopfjnkjmgpjgnijochgdlhab) (`Store ID: 0RDCKB9JFQFQ`, verified live).
+
+## Manual Install (Chrome Developer Mode / Source)
 1. Download `ce30-evidence-builder-v1.0.0.zip` from the [v1.0.0 GitHub Release](https://github.com/xiaomo945/ce30-chargeback-evidence-builder/releases/tag/v1.0.0) and unzip it to a local folder.
 2. Open `chrome://extensions` (or `edge://extensions`) and enable **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder (or `chrome-ce30-dispute-ext`).
